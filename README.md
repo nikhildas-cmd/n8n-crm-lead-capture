@@ -34,4 +34,4 @@ This is a full lead capture & follow-up CRM workflow built using [n8n](https://n
 
 ---
 
-Built with 💚 by [@YourName]
+Built with 💚 by [Nikhildas R]
